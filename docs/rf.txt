@@ -1,0 +1,107 @@
+# RF — Sistema IoT de asistencia para personas con discapacidad visual
+# Fuente: tarea_1_2_sistema_IoT_de_asistencia_para_personas_con_discapacidad_visual.docx
+# Estado: DOCUMENTO BASE — fuente de verdad del proyecto
+
+═══════════════════════════════════════════════════
+OBJETIVO
+═══════════════════════════════════════════════════
+
+Desarrollar un sistema IoT portátil de asistencia para personas con discapacidad visual
+en espacios interiores, mediante una mochila cruzada equipada con sensores ultrasónicos
+y geolocalización aproximada, integrado con aplicaciones web y móvil para monitoreo
+en tiempo real y análisis de datos utilizando servicios en la nube.
+
+═══════════════════════════════════════════════════
+ALCANCE — FUNCIONALIDADES REQUERIDAS
+═══════════════════════════════════════════════════
+
+[ ] Diseñar un dispositivo portátil basado en ESP32 para detección de obstáculos
+[ ] Implementar sensores ultrasónicos para identificar objetos cercanos al usuario
+[ ] Integrar alertas sonoras y vibración para notificar obstáculos detectados
+[ ] Desarrollar aplicación móvil en Kotlin para monitoreo y visualización
+[ ] Implementar panel web en Angular para consulta de datos y estadísticas
+[ ] Utilizar Firebase como plataforma de servicios en la nube (almacenamiento + sincronización)
+[ ] Registrar eventos: obstáculos, ubicación aproximada, frecuencia de alertas
+[ ] Generar estadísticas y visualizaciones para análisis de datos
+
+FUERA DE ALCANCE:
+- Navegación autónoma
+- Posicionamiento exacto en interiores
+- Sistemas avanzados de inteligencia artificial
+
+═══════════════════════════════════════════════════
+METODOLOGÍA DE ANÁLISIS DE DATOS
+═══════════════════════════════════════════════════
+
+Tipo: Análisis descriptivo
+
+Patrones a analizar:
+- Cantidad de obstáculos detectados por zona
+- Frecuencia de alertas durante los recorridos
+- Zonas con mayor nivel de riesgo o incidencias
+- Recorridos problemáticos con alta concentración de obstáculos
+- Patrones de movilidad y desplazamiento en interiores
+
+═══════════════════════════════════════════════════
+PIPELINE DE DATOS — ETAPAS
+═══════════════════════════════════════════════════
+
+1. RECOPILACIÓN
+   - Sensores ultrasónicos conectados a ESP32 (mochila portátil)
+   - Transmisión vía WiFi hacia plataforma en la nube
+
+2. LIMPIEZA
+   - Validación para evitar: registros duplicados, datos incompletos, lecturas erróneas del sensor
+
+3. TRANSFORMACIÓN
+   Campos requeridos al clasificar los registros:
+   - zona_interior        ← CAMPO OBLIGATORIO
+   - tipo_incidencia      ← CAMPO OBLIGATORIO
+   - nivel_riesgo         ← CAMPO OBLIGATORIO
+   - frecuencia_alertas   ← CAMPO OBLIGATORIO
+   - recorridos           ← CAMPO OBLIGATORIO
+
+4. ENTRADA
+   - Integración desde dispositivo IoT hacia base de datos central
+   - Disponible para consulta desde apps web y móvil
+
+5. PROCESAMIENTO
+   - Lenguaje: Python
+   - Librería principal: Pandas
+   - Métricas: incidencias, frecuencia de alertas, zonas críticas
+
+6. INTERPRETACIÓN
+   - Visualización: Matplotlib
+   - Destino: panel web Angular
+
+7. ALMACENAMIENTO
+   - Histórico: SQL Server
+   - Tiempo real / sincronización: Firebase
+
+═══════════════════════════════════════════════════
+STACK TECNOLÓGICO
+═══════════════════════════════════════════════════
+
+Hardware:     ESP32 + sensores ultrasónicos
+Mobile:       Kotlin
+Web:          Angular
+Cloud/RT:     Firebase
+BD histórica: SQL Server
+Procesamiento: Python + Pandas
+Visualización: Matplotlib
+
+═══════════════════════════════════════════════════
+ZONAS
+═══════════════════════════════════════════════════
+
+El sistema trabaja con zonas interiores predefinidas.
+Cada zona está asociada a un área específica del entorno.
+Las incidencias se relacionan con zonas aproximadas (no posicionamiento exacto).
+
+═══════════════════════════════════════════════════
+NOTAS PARA EL ORQUESTADOR
+═══════════════════════════════════════════════════
+
+- Los 5 campos de TRANSFORMACIÓN son la referencia crítica para validar modelos de datos
+- Cualquier esquema de Firebase, modelo Kotlin o endpoint Angular debe contener estos campos
+- Si alguno falta en cualquier capa → generar TAREA RESULTANTE con prioridad ALTA
