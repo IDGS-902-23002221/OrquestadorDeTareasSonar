@@ -1,0 +1,55 @@
+Folder PATH listing for volume Windows
+Volume serial number is 00000090 CC83:713B
+C:.
+¦   tree.txt
+¦   
++---OrquestadorDeTareas
+    ¦   .claudeignore
+    ¦   CLAUDE.MD
+    ¦   
+    +---escuela
+    ¦   ¦   reglas-tareas.md
+    ¦   ¦   
+    ¦   +---materias
+    ¦       +---aplicaciones-web-progresivas
+    ¦       ¦       info.md
+    ¦       ¦       
+    ¦       +---creacion-videojuegos
+    ¦       ¦       info.md
+    ¦       ¦       
+    ¦       +---desarrollo-movil-integral
+    ¦       ¦       info.md
+    ¦       ¦       
+    ¦       +---gestion-procesos-desarrollo-software
+    ¦       ¦       info.md
+    ¦       ¦       
+    ¦       +---integradora
+    ¦       ¦   ¦   info.md
+    ¦       ¦   ¦   
+    ¦       ¦   +---proyecto
+    ¦       ¦   ¦   ¦   decisiones.md
+    ¦       ¦   ¦   ¦   
+    ¦       ¦   ¦   +---docs
+    ¦       ¦   ¦   ¦       materias.md
+    ¦       ¦   ¦   ¦       rf.txt
+    ¦       ¦   ¦   ¦       
+    ¦       ¦   ¦   +---src
+    ¦       ¦   ¦   ¦   +---firmware
+    ¦       ¦   ¦   ¦   ¦       CLAUDE.md
+    ¦       ¦   ¦   ¦   ¦       
+    ¦       ¦   ¦   ¦   +---mobile
+    ¦       ¦   ¦   ¦   ¦       CLAUDE.md
+    ¦       ¦   ¦   ¦   ¦       
+    ¦       ¦   ¦   ¦   +---web
+    ¦       ¦   ¦   ¦           CLAUDE.md
+    ¦       ¦   ¦   ¦           
+    ¦       ¦   ¦   +---tasks
+    ¦       ¦   ¦           historial.md
+    ¦       ¦   ¦           pendientes.txt
+    ¦       ¦   ¦           
+    ¦       ¦   +---tickets
+    ¦       +---negociacion-empresarial
+    +---trabajo
+        +---freelance
+        +---personal
+            +---portafolio

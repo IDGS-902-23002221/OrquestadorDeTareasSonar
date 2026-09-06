@@ -1,8 +1,0 @@
-# Tareas Pendientes
-
-> Claude escribe aquí las tareas generadas. El equipo lee este archivo para saber qué hay que hacer.
-> Cuando una tarea se resuelve, moverla a tasks/historial.md
-
----
-
-[ Sin tareas aún ]

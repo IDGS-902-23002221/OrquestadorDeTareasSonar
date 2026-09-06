@@ -1,29 +1,36 @@
-# CLAUDE.md — Sonar
+﻿# CLAUDE.md - Orquestador de Tareas
 
-Sistema IoT de asistencia para personas con discapacidad visual.
-ESP32 + sensores ultrasónicos → Kotlin (mobile) + Angular (web) → Firebase + SQL Server.
+Sistema personal para organizar contexto de escuela y trabajo.
+Antes de responder, lee los archivos relevantes segun lo que se pida.
+No propongas nada sin que el usuario lo confirme.
 
-## Antes de responder cualquier cosa
-Lee los archivos relevantes del contexto. Si no tienes acceso a alguno, dilo.
-No respondas sin contexto. No propongas nada sin que el usuario lo confirme.
+## Dominios
 
-## Dónde está todo
-- Fuente de verdad del proyecto → `docs/rf.txt`
-- Reglas para generar tareas → `docs/reglas-tareas.md`
-- Criterios por materia → `docs/materias.md`
-- Tareas pendientes → `tasks/pendientes.txt`
-- Historial de tareas resueltas → `tasks/historial.md`
-- Decisiones de arquitectura → `docs/decisiones.md`
-- Cada módulo tiene su propio `CLAUDE.md` con reglas específicas
+- escuela/  -> materias del cuatrimestre actual
+- trabajo/  -> proyectos freelance y personales
 
-## Equipo
-> Definir cuando esté integrado. Formato en `docs/reglas-tareas.md`.
+## Escuela
 
-## Estado del proyecto
-```
-FASE:           Planeación
-CÓDIGO:         Ninguno
-EQUIPO:         No definido
-MATERIAS:       Por definir
-```
-> Actualizar cuando el usuario lo indique.
+Cuatrimestre actual, 5 materias:
+- Desarrollo Movil Integral        -> escuela/materias/desarrollo-movil-integral/info.md
+- Aplicaciones Web Progresivas     -> escuela/materias/aplicaciones-web-progresivas/info.md
+- Gestion de Procesos de Desarrollo de Software -> escuela/materias/gestion-procesos-desarrollo-software/info.md
+- Negociacion Empresarial          -> escuela/materias/negociacion-empresarial/info.md
+- Creacion de Videojuegos          -> escuela/materias/creacion-videojuegos/info.md
+
+Integradora (combina Movil + Web) -> escuela/materias/integradora/info.md
+Proyecto actual de integradora: Vision Guard -> escuela/materias/integradora/proyecto/
+
+Reglas para generar tickets/tareas -> escuela/reglas-tareas.md
+
+Cuando el usuario pida contexto de una materia, lee su info.md.
+Cuando pida contexto de integradora, lee su info.md y el de las dos materias que combina.
+
+## Trabajo
+
+- trabajo/freelance/  -> un folder por cliente
+- trabajo/personal/   -> proyectos propios (ej. portafolio)
+
+## Estado
+Ponderaciones de materias: pendientes, ninguna definida aun.
+Equipo de integradora: por definir.
